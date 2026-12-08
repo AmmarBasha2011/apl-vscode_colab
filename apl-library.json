@@ -1,0 +1,20 @@
+{
+  "name": "vscode_colab",
+  "package": "vscode-colab",
+  "version": "1.0.0",
+  "title": "مكتبة vscode_colab — مكتبة vscode_colab للغة APL للغة APL",
+  "description": "مكتبة vscode_colab للغة APL. كلمات عربية للغة APL تلف حزمة vscode_colab.",
+  "entry": "vscode_colab_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vscode-colab"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vscode_colab"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vscode_colab"
+}
